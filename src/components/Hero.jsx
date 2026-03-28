@@ -7,7 +7,7 @@ import { SQUARE_DATA } from "@/utils/helper";
 
 const Hero = () => {
   return (
-    <div className="relative max-w-360 w-full mx-auto lg:mb-20.25 md:mt-0 mt-15">
+    <div className="relative max-w-360 w-full mx-auto lg:mb-30.25 md:mt-0 mt-15">
       <Image
         src="/Images/webp/Home.webp"
         width={1440}
@@ -51,12 +51,14 @@ const Hero = () => {
             leading-100 rounded-full border
             duration-300 ease-in border-transparent
             hover:text-primary hover:bg-white hover:border hover:border-primary
+            shadow-[0px_12px_43.8px_-10px_rgba(237,28,37,1)]
             text-[clamp(8px,1.2vw,100%)] xl:text-xl
             px-2 md:px-3 lg:px-6
             py-2 md:py-3 lg:py-3.75
           "
         />
       </div>
+
       <div className="absolute lg:-bottom-[6%] md:-bottom-[4%] sm:bottom-[6%] bottom-[8%] right-[5%] w-[35%] sm:w-[40%] md:w-[45%] xl:w-[49%]">
         <Slider />
       </div>
@@ -87,7 +89,7 @@ const Hero = () => {
                 text-[clamp(6px,0.8vw,10px)] xl:text-[10px]
               "
               >
-                {index}
+                {index + 1}
               </span>
               <span
                 className="
@@ -108,6 +110,7 @@ const Hero = () => {
             duration-300 ease-in border-transparent
             hover:text-primary hover:bg-white hover:border hover:border-primary
             text-[clamp(8px,1.2vw,100%)] xl:text-xl
+             shadow-[0px_12px_43.8px_-10px_rgba(237,28,37,1)]
             px-2 md:px-3 lg:px-6
             py-2 md:py-3  lg:py-3.75
           "

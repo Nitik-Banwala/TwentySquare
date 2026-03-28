@@ -6,7 +6,7 @@ import Link from "next/link";
 const Footer = () => {
   return (
     <div className="w-full mx-auto bg-ternary pt-9.5 md:mt-20.25">
-      <footer className="max-w-360 mx-auto flex flex-col px-4 sm:px-6 lg:px-8">
+      <footer className="max-w-360 w-full mx-auto flex flex-col px-4 sm:px-6 lg:pl-8 lg:pr-[69.89px]">
         <div className="flex flex-col lg:flex-row justify-between gap-10 lg:gap-0 w-full">
           <div className="flex flex-col sm:flex-row w-full lg:w-1/2 gap-8 sm:gap-0 justify-between">
             <Link href={"/"} className="shrink-0">
@@ -14,12 +14,12 @@ const Footer = () => {
                 src={"/Images/webp/logo.webp"}
                 height={60}
                 width={142}
-                style={{ maxWidth: "100%", height: "60px", cursor: "pointer" }}
                 alt="logo"
+                className="md:h-15 md:w-full h-10 w-20 object-contain cursor-pointer mr-0 md:mr-0 sm:mr-10 "
               />
             </Link>
 
-            <ul className="flex flex-wrap gap-6 sm:gap-0 sm:justify-end w-full">
+            <ul className="md:flex flex-wrap grid grid-cols-2 gap-6 sm:gap-0 sm:justify-end w-full">
               {FOOTER_LINKS.map((item, i) => (
                 <div
                   className="flex flex-col gap-3 min-w-30 sm:max-w-33.75 w-full"
@@ -43,13 +43,13 @@ const Footer = () => {
           <div
             className="
             lg:-rotate-[3.5deg]
-            md:max-w-82.5 max-w-75 w-full
+            md:max-w-82.5 max-w-60 w-full
             bg-white
             shadow-[-33px_37px_43.6px_-17px_rgba(0,0,0,0.1)]
-            px-[21.89px]
+            px-4 md:px-[21.89px]
             flex flex-col
             rounded-2xl
-            pt-1.5 pb-4.5
+            pt-1.5 pb-1.5 md:pb-4.5
             mx-auto lg:mx-0
           "
           >
@@ -60,15 +60,17 @@ const Footer = () => {
               style={{ maxWidth: "47px", height: "47px" }}
               alt="footerHelp"
             />
-            <h2 className="text-2xl font-semibold">Need some help?</h2>
+            <h2 className="md:text-2xl text-lg font-semibold">
+              Need some help?
+            </h2>
             <div className="flex gap-2.5 mt-3 leading-100">
               <Button
                 text={"Chat With Us"}
-                className="rounded-full bg-ternary px-4 py-2.5 text-sm font-semibold border border-quadratic leading-100 hover:border-transparent hover:bg-primary hover:text-white duration-300 ease-in"
+                className="rounded-full bg-ternary md:px-4 px-2 py-2.5 text-sm font-semibold border border-quadratic leading-100 hover:border-transparent hover:bg-primary hover:text-white duration-300 ease-in"
               />
               <Button
                 text={"Contact Us"}
-                className="rounded-full bg-ternary px-4 py-2.5 text-sm font-semibold border border-quadratic leading-100 hover:border-transparent hover:bg-primary hover:text-white duration-300 ease-in"
+                className="rounded-full bg-ternary md:px-4 px-2 py-2.5 text-sm font-semibold border border-quadratic leading-100 hover:border-transparent hover:bg-primary hover:text-white duration-300 ease-in"
               />
             </div>
           </div>
@@ -96,7 +98,7 @@ const Footer = () => {
                 src={link.src}
                 height={24}
                 width={24}
-                alt="instagram"
+                alt={index}
               />
             ))}
           </div>

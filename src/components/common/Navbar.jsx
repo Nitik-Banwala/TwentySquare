@@ -27,8 +27,8 @@ const Navbar = () => {
   }, [hamburgerState]);
   return (
     <div
-      className={`${scrolled ? "bg-white shadow-md" : "bg-transparent"} 
-            w-full mx-auto fixed top-0 left-0 z-20 duration-300 ease-in`}
+      className={`${scrolled ? "bg-white shadow-md" : "bg-[linear-gradient(180deg,#FFFFFF_0%,rgba(255,255,255,0)_100%)] "} 
+            w-full mx-auto fixed top-0 left-0 z-20 duration-300 ease-in `}
     >
       <nav className="max-w-360 px-4 py-3 mx-auto flex justify-between items-center">
         <Link
@@ -76,11 +76,9 @@ const Navbar = () => {
                 <Icons icon={"download"} pathClass={"group-hover:fill-white"} />
               }
             />
-            <div className="relative group duration-300 ease-in  rounded-full border border-transparent hover:border-primary  hover:bg-primary">
+            <div className="absolute top-[1.5%] right-[15%] md:right-[8%] lg:relative lg:top-auto lg:translate-y-0 lg:right-auto group duration-300 ease-in rounded-full border border-transparent hover:border-primary hover:bg-primary">
               <Button
-                className={
-                  "border border-secondary w-fit p-[12.5px] rounded-full duration-300 ease-in hover:text-primary hover:border-transparent"
-                }
+                className="border border-secondary w-fit p-[12.5px] rounded-full duration-300 ease-in hover:text-primary hover:border-transparent"
                 icon={
                   <Icons icon={"cart"} pathClass={"group-hover:fill-white"} />
                 }
