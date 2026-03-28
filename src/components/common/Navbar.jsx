@@ -76,7 +76,7 @@ const Navbar = () => {
                 <Icons icon={"download"} pathClass={"group-hover:fill-white"} />
               }
             />
-            <div className="absolute top-[1.5%] right-[15%] md:right-[8%] lg:relative lg:top-auto lg:translate-y-0 lg:right-auto group duration-300 ease-in rounded-full border border-transparent hover:border-primary hover:bg-primary">
+            <div className="relative lg:flex hidden lg:right-auto group duration-300 ease-in rounded-full border border-transparent hover:border-primary hover:bg-primary">
               <Button
                 className="border border-secondary w-fit p-[12.5px] rounded-full duration-300 ease-in hover:text-primary hover:border-transparent"
                 icon={
@@ -93,6 +93,13 @@ const Navbar = () => {
               }
             />
           </div>
+        </div>
+        <div className="absolute lg:hidden flex top-[10%] right-[15%] md:right-[8%] z-20 lg:relative lg:top-auto lg:translate-y-0  lg:right-auto group duration-300 ease-in rounded-full border border-transparent hover:border-primary hover:bg-primary">
+          <Button
+            className="border border-secondary w-fit p-[12.5px] rounded-full duration-300 ease-in hover:text-primary hover:border-transparent"
+            icon={<Icons icon={"cart"} pathClass={"group-hover:fill-white"} />}
+          />
+          <span className="h-1.5 w-1.5 rounded-full bg-primary absolute top-[22%] right-[20%] group-hover:bg-white"></span>
         </div>
         {hamburgerState ? (
           <RxCross2
