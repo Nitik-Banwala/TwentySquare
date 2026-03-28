@@ -7,7 +7,7 @@ import Button from "./Button";
 import Icons from "./Icons";
 import { GiHamburgerMenu } from "react-icons/gi";
 import { RxCross2 } from "react-icons/rx";
-import Swal from "sweetalert2";
+
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -60,14 +60,7 @@ const Navbar = () => {
             className={`flex ${hamburgerState ? "gap-3 flex-col items-center mt-4" : "gap-2.5"}`}
           >
             <Button
-              onClick={() =>
-                Swal.fire({
-                  title: "Downloading!",
-                  text: "Download Finished",
-                  icon: "success",
-                  confirmButtonText: "Back",
-                })
-              }
+            
               className={
                 "border border-secondary group font-semibold leading-100 px-5.25 py-3.25 rounded-full duration-300 ease-in hover:bg-primary hover:text-white hover:border-transparent"
               }
